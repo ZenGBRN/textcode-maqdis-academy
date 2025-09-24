@@ -1,23 +1,52 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="generator" content="GitLab Pages">
-    <title>Plain HTML site using GitLab Pages</title>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Perusahaan</title>
     <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <div class="navbar">
-      <a href="https://pages.gitlab.io/plain-html/">Plain HTML Example</a>
-      <a href="https://gitlab.com/pages/plain-html/">Repository</a>
-      <a href="https://gitlab.com/pages/">Other Examples</a>
-    </div>
+</head>
+<body>
 
-    <h1>Hello World!</h1>
+    <header class="header">
+        <div class="logo">
+            <a href="#"></a>
+            <span class="logo-text">GBRN.co</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#sosial">Sosial</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger-menu" aria-label="Toggle navigation">&#9776;</button>
+    </header>
 
-    <p>
-      This is a simple plain-HTML website on GitLab Pages, without any fancy static site generator.
-    </p>
-  </body>
+    <main class="main-content">
+        <section id="beranda" class="hero-section">
+            <div class="hero-text">
+                <h1>Selamat Datang di Perusahaan Kami</h1>
+                <p>Kami adalah perusahaan inovatif yang berfokus pada solusi teknologi terkini. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium iusto fugit exercitationem, minima officiis, at quod facilis dicta reprehenderit omnis doloremque numquam sapiente commodi. Quia provident doloribus labore. Possimus, ipsum. 
+                  <strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</strong>
+                </p>
+            </div>
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/600x400" alt="Gambar tentang perusahaan">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            <a href="https://www.youtube.com" target="_blank">YouTube</a>
+            <a href="https://www.website.com" target="_blank">Website</a>
+        </div>
+        <p>&copy; 2025 Perusahaan Saya. Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
 </html>
-
