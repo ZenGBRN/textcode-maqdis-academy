@@ -2,18 +2,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const hamburgerMenu = document.querySelector('.hamburger-menu');
     const navMenu = document.querySelector('.nav-menu');
 
+
     hamburgerMenu.addEventListener('click', () => {
         navMenu.classList.toggle('active');
-        hamburgerMenu.classList.toggle('active'); // Tambahkan/hapus kelas 'active' pada hamburger
+        hamburgerMenu.classList.toggle('active');
     });
 
-    // Menutup menu saat link diklik
+    // Close menu when a link is clicked
     document.querySelectorAll('.nav-menu a').forEach(link => {
         link.addEventListener('click', () => {
-            if (navMenu.classList.contains('active')) {
-                navMenu.classList.remove('active');
-                hamburgerMenu.classList.remove('active');
-            }
+            navMenu.classList.remove('active');
+            hamburgerMenu.classList.remove('active');
         });
     });
 });
